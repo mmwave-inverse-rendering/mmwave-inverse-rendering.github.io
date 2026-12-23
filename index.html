@@ -88,6 +88,11 @@
       cursor: not-allowed; opacity: 0.65; pointer-events: none;
     }
     .button.is-coming-soon .icon { color: #fff; }
+    /* a live link: the accent blue of the 3dps and 4dps pages (--acc-in holds the same
+       value in both themes) */
+    .button.is-live { background: var(--acc-in); border-color: var(--acc-in); color: #fff; }
+    .button.is-live .icon { color: #fff; }
+    .button.is-live:hover { filter: brightness(1.08); color: #fff; }
 
     /* Bulma's .section is 3rem top AND bottom, so adjacent sections sat
        ~100px apart. Trim only the vertical padding (the shorthand would
@@ -228,31 +233,31 @@
           <div class="column has-text-centered">
             <div class="publication-links">
               <span class="link-block">
-                <a href="https://doi.org/10.1007/978-3-032-37359-5_9" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://doi.org/10.1007/978-3-032-37359-5_9" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-live">
                   <span class="icon"><i class="fas fa-file-pdf"></i></span>
                   <span>Paper</span>
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://media.springernature.com/original/springer-static/esm/chp%3A10.1007%2F978-3-032-37359-5_9/MediaObjects/700421_1_En_9_MOESM1_ESM.pdf" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://media.springernature.com/original/springer-static/esm/chp%3A10.1007%2F978-3-032-37359-5_9/MediaObjects/700421_1_En_9_MOESM1_ESM.pdf" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-live">
                   <span class="icon"><i class="fas fa-file-archive"></i></span>
                   <span>Supplementary</span>
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://github.com/adnan-armouti/mmWave-Inverse-Rendering" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://github.com/adnan-armouti/mmWave-Inverse-Rendering" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-live">
                   <span class="icon"><i class="fab fa-github"></i></span>
                   <span>Code</span>
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://www.youtube.com/watch?v=UjcEwDx3bns" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://www.youtube.com/watch?v=UjcEwDx3bns" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-live">
                   <span class="icon"><i class="fab fa-youtube"></i></span>
                   <span>Video</span>
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://drive.google.com/file/d/1E5c7vM5N7udhou3jiCmoKmwWtcAGs6Rg/view?usp=sharing" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://drive.google.com/file/d/1E5c7vM5N7udhou3jiCmoKmwWtcAGs6Rg/view?usp=sharing" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-live">
                   <span class="icon"><i class="fas fa-image"></i></span>
                   <span>Poster</span>
                 </a>
